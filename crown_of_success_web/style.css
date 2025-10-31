@@ -1,0 +1,186 @@
+/* --- Estilos generales --- */
+boo;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transpdy {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #969696;
+    color: rgb(155, 155, 155);
+}
+
+/* --- Barra de navegación --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #929292;
+    padding: 15px 40px;
+}
+
+.navbar .logo {
+    height: 50px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #ffffffa4;
+    font-weight: bold;
+}
+
+.navbar ul li a:hover {
+    color: rgba(255, 255, 255, 0.637);
+}
+
+/* --- Sección principal (hero) --- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to bottom, #ffffff00, #111);
+}
+
+.hero h1 {
+    font-size: 3em;
+    color: #ffffff9d;
+}
+
+.hero p {
+    font-size: 1.2em;
+}
+
+/* --- Formulario de contacto --- */
+.contact-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #000000f3;
+}
+
+.contact-section h2 {
+    color: #838383d2;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    border: 2px solid #6b6b6b00;
+    border-radius: 5px;
+    background-color: #8f8f8f00;
+    color: rgba(255, 255, 255, 0);
+}
+
+button {
+    background-color: #ffffff69;
+    color: black;
+    font-weight: bold;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffffff;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #00000000;
+    font-size: 0.9em;
+}.logo {
+  width: 120px; /* tamaño del logo */
+  display: block;
+  margin: 20px auto; /* centrado */
+}/* ---- Sección de productos ---- */
+.productos {
+  text-align: center;
+  padding: 50px 20px;
+  color: rgba(255, 255, 255, 0);
+}
+
+.productos h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #fff0f000; /* dorado */
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.producto {
+  background-color: #111111;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  transition: transform 0.3s ease;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.producto p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #c2c2c2;
+}body {
+  background: linear-gradient(135deg, #ffffff, #e0e0e0);
+  color: #000000cc;
+}h1 {
+  color: rgba(255, 255, 255, 0);
+  text-shadow: 0 0 10px #00000000, 0 0 20px #cfcfcf00;
+}h1 {
+  color: #ffffff00;
+  background: linear-gradient(90deg, #ffffff00, #a0a0a000, #ffffff00);
+  background-size: 200% autarent;
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}img {
+  filter: brightness(1.2);
+}.galeria img {
+  filter: brightness(1.3); /* Aumenta el brillo un 50% */
+  transition: all 0.3s ease; /* Hace que el efecto sea suave */
+}
+
+/* Si quieres que brillen aún más al pasar el mouse */
+.galeria img:hover {
+  filter: brightness(1.6);
+  transform: scale(1.05); /* Pequeño zoom al pasar el cursor */
+}.galeria img {
+  filter: brightness(1.4); /* Aumenta el brillo */
+  transition: all 0.3s ease;
+}
+
+.galeria img:hover {
+  filter: brightness(1.8);
+  transform: scale(1.05);
+}
